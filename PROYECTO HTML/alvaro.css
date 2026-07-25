@@ -1,0 +1,115 @@
+body{
+    margin-top: 30px;
+    background-image: url("Lord\ of\ the\ rings.jfif");
+
+}
+
+header h1{
+    color: white;
+    text-align:left;
+    font-size: 40px;
+    background-color:black;
+    padding: 30px;
+}
+
+header p{
+    font-size: 20px;
+    background-color:white;
+    color: black;
+}
+
+.Señor-de-los-anillos {
+    margin-top: 20px;
+    font-weight:normal;
+    text-decoration: none;
+    font-size: 35px;
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* dos columnas iguales */
+    font-size: 20px;
+    gap: 30px;                      /* espacio entre columnas */
+    justify-items: center; ;        /* centra contenido en cada celda */
+}
+
+.Comunidad-anillo,
+.las-dos-torres,
+.el-retorno-del-rey {
+    margin: 30px;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    border: 0.1px solid black;
+    padding:15px;
+    background-color: white;
+}
+
+.Comunidad-anillo:hover,
+.las-dos-torres:hover,
+.el-retorno-del-rey:hover {
+    transform: scale(1.1);
+    background-color: gray;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.Comunidad-anillo:hover .descripcion-pelicula,
+.las-dos-torres:hover .descripcion-pelicula,
+.el-retorno-del-rey:hover .descripcion-pelicula {
+    background-color: darkblue;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.el-retorno-del-rey {
+    grid-column: 1/-1;
+    justify-self: center;
+}
+
+.descripcion-pelicula {
+    margin-top: 15px;
+    font-size: 30px;
+    text-decoration: none;
+    border: 0.1px solid black;
+    padding: 10px;
+    background-color:azure;
+    color:black
+}
+
+.descripcion-pelicula:hover {
+    font-size: 34px;            /* antes 50px */
+    background-color: #b0b0b0;  /* gris medio suave */
+    color: white;               /* contraste */
+}
+
+.Comunidad-anillo:hover .an,
+.las-dos-torres:hover .an,
+.el-retorno-del-rey:hover .an {
+    font-size:24px;      /* antes 40px */
+    background-color: white;
+    padding: 20px;
+
+}
+
+.Comunidad-anillo:hover .li,
+.las-dos-torres:hover .li,
+.el-retorno-del-rey:hover .li {
+    background-color: white;
+    font-size: 24px;     /* antes 40px */
+    padding: 20px;
+}
+
+p.marrior:hover {
+    font-size: 40px;
+}
+
+img:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 16px;
+}
